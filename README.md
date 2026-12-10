@@ -1,6 +1,6 @@
 # Hi there, I'm Navneet Singh! 👋
 
-🌍 **Based in Daltonganj, Jharkhand, India** | 💡 **Startup Mindset • Turning Ideas into Code**
+🌍 **Based in Chandigarh, India** | 💡 **Startup Mindset • Turning Ideas into Code**
 
 *Software Developer | Full-Stack Web & Real-Time Apps | Next.js, React, TypeScript, Python, C/C++ & Firebase*
 
